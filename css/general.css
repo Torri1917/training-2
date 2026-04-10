@@ -1,0 +1,59 @@
+@import url('navg.css');
+@import url('chatbot.css');
+@import url('blk1.css');
+@import url('blk2.css');
+@import url('blk3.css');
+@import url('blk4.css');
+@import url('blk5.css');
+@import url('blk6.css');
+@import url('blk7.css');
+
+@font-face {
+    font-family: "Geologica";
+    src: url(font/Geologica-VariableFont_CRSV\,SHRP\,slnt\,wght.ttf);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    border: 0;
+    background-size: cover;
+}
+
+body {
+    font-family: "Geologica";
+}
+
+.wsize {
+    width: calc(100vw - 4vw - 4vw);
+    margin-left: 4vw;
+    /* display: flex;
+    justify-content: center; */
+}
+
+.hsize {
+    height: 92vh;
+    /* display: flex;
+    align-items: center; */
+}
+
+.separator {
+    width: 100%;
+    height: 10vh;
+}
+
+.colorhead {
+    width: 50vw;
+    background: linear-gradient(to top, rgba(83, 157, 218, 0.5), rgba(145, 228, 255, 0.3));
+    border-radius: 10vw;
+    text-align: center;
+    color: rgb(10, 80, 112);
+    text-shadow: 0 0 3vw rgb(16, 71, 97);
+}
+
+
+
+
+
+

@@ -1,0 +1,81 @@
+.block3 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 4vh 0vw;
+    box-sizing: border-box;
+}
+
+.block3:hover {
+    /* background-color: rgba(0, 0, 0, 0.1); */
+}
+
+.block3>div {
+    /* background-color: aquamarine; */
+    width: 100%;
+    height: calc(92vh - 4vh - 4vh);
+    border-radius: 2vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    /* gap: 3vh; */
+}
+
+.block3>div>div {
+    /* background-color: aquamarine; */
+    /* width: 100%; */
+    /* height: calc(92vh - 4vh - 4vh); */
+    padding: 3vh 4vw;
+    border-radius: 2vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 3vh;
+    color: rgb(0, 0, 0);
+    text-shadow: 0 0 0.5vw white;
+    transition: 0.35s ease-in-out;
+}
+
+.block3>div>div:hover {
+    /* background-color: rgba(0, 0, 0, 0.1); */
+    backdrop-filter: blur(0.75vw);
+    text-shadow: 0 0 0.5vw rgb(0, 0, 0);
+    color: rgb(255, 255, 255);
+    border: 0.25vw solid rgba(255, 255, 255, 0.125);
+}
+
+.block3>div>div>div {
+    /* background-color: rgba(0, 0, 0, 0.15); */
+    width: 40vw;
+    border-radius: 1vw;
+    text-align: center;
+}
+
+.block3>div>div>div:hover {
+    /* background-color: rgba(0, 0, 0, 0.15); */
+}
+
+.block3>div>div>div:nth-of-type(1) {
+    font-size: 4vw;
+}
+
+.block3>div>div>div:nth-of-type(2) {
+    word-wrap: break-word;
+}
+
+.block3>div>div>div:nth-of-type(3) {
+    width: 20vw;
+    padding: 1vh 3vw;
+    font-size: 2vw;
+    /* background-color: rgba(0, 0, 0, 0.15); */
+}
+
+.block3>div>div>div:nth-of-type(3):hover {
+    background-color: rgba(0, 0, 0, 0.15);
+}
+
+/* .block3>div>div:nth-of-type(3):hover {
+    padding: 1vh 3vw;
+} */

@@ -1,0 +1,73 @@
+.block7 {
+    background-color: antiquewhite;
+    
+}
+
+.b7-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    /* gap: 2vw; */
+}
+
+.fot-logo {
+    color: rgb(52, 187, 58);
+    font-size: 1.65vw;
+    font-family: 'Geologica';
+    text-transform: uppercase;
+    filter: grayscale(1);
+}
+
+.fot-logo:hover {
+    color: rgb(85, 214, 91);
+}
+
+.fot-links {
+    display: flex;
+    flex-direction: row;
+    gap: 2vw;
+}
+
+.fot-links>* {
+    color: rgb(85, 85, 85);
+    text-decoration: none;
+    font-size: 1.15vw;
+}
+
+.fot-links>*:hover {
+    text-decoration: underline;
+}
+
+.fot-icons {
+    display: flex;
+    flex-direction: row;
+    gap: 2vw;
+}
+
+.fot-icons>* {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0.25vw;
+    width: 2.75vw;
+    height: 1.85vw;
+    font-size: 1.35vw;
+    border-radius: 1vw;
+    border: 0.1vw dashed gray;
+}
+
+.fot-icons>*>img {
+    width: 1.45vw;
+    height: 1.45vw;
+    /* filter: invert(1); */
+    /* filter: grayscale(1); */
+}
+
+.fot-icons>*:hover {
+    background-color: rgba(0, 0, 0, 0.178);
+}
+.fot-fot>* {
+    font-size: 1.25vw;
+    color: rgb(78, 78, 78);
+}

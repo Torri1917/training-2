@@ -1,0 +1,72 @@
+.block6 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* flex-direction: column; */
+}
+
+/* .block6:hover { */
+    /* background-color: rgba(0, 0, 0, 0.1); */
+/* } */
+
+.block6>div {
+    width: 35vw;
+    height: 85vh;
+    border-radius: 2vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 3vh;
+    padding: 2vh 3vw;
+    
+}
+
+.block6>div:hover {
+    background-color: rgba(0, 0 , 0 , 0.2);
+}
+
+.block6>div>div {
+    font-size: 2vw;
+}
+
+.block6>div>label {
+    width: 100%;
+    background-color: rgba(0, 0 , 0 , 0.5);
+    border-radius: 1.05vw;
+}
+
+.block6>div>label>span {
+    width: 100%;
+    padding: 0 1.5vw;
+    box-sizing: border-box;
+    font-size: 1.25vw;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+}
+
+.block6>div>label>input {
+    width: 100%;
+    height: 6vh;
+    border-radius: 0 0 0.85vw 0.85vw;
+    box-sizing: border-box;
+    padding: 0vh 1vw;
+    font-size: 1.35vw;
+}
+
+.block6>div>a {
+    width: 100%;
+    /* height: 6vh; */
+    background-color: rgba(0, 0 , 0 , 0.75);
+    border-radius: 0.85vw 0.85vw 0.85vw 0.85vw;
+    box-sizing: border-box;
+    padding: 2vh 1vw;
+    font-size: 1.35vw;
+    color: white;
+    text-align: center;
+}
+
+/* .block6>div>label>input:active { */
+    /* border: none; */
+/* } */
